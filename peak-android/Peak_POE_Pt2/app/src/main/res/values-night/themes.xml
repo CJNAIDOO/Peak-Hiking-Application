@@ -1,0 +1,46 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- PEAK theme (Part 3 UI pass). Every colour comes from colors.xml, which has light and
+         dark (values-night) versions, so this one theme serves both modes.
+         Before this, no colours were set and Material filled in its default purple, which
+         clashed with the hard-coded orange. Violet is now a deliberate accent for controls;
+         orange stays the colour for primary actions. -->
+    <style name="Base.Theme.Peak_POE_Pt2" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/peak_violet</item>
+        <item name="colorOnPrimary">@color/peak_on_violet</item>
+        <item name="colorPrimaryContainer">@color/peak_violet_container</item>
+        <item name="colorOnPrimaryContainer">@color/peak_on_violet_container</item>
+        <item name="colorSecondary">@color/peak_violet</item>
+        <item name="colorOnSecondary">@color/peak_on_violet</item>
+        <item name="colorSecondaryContainer">@color/peak_violet_container</item>
+        <item name="colorOnSecondaryContainer">@color/peak_on_violet_container</item>
+        <item name="colorTertiary">@color/peak_orange</item>
+        <item name="colorOnTertiary">@color/peak_on_orange</item>
+
+        <item name="android:colorBackground">@color/peak_background</item>
+        <item name="colorSurface">@color/peak_surface</item>
+        <item name="colorOnSurface">@color/peak_text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/peak_text_secondary</item>
+        <item name="colorOutline">@color/peak_divider</item>
+        <item name="colorError">@color/peak_error</item>
+
+        <!-- Manrope everywhere: plain TextViews use fontFamily; Material components use
+             the text appearances below, which would otherwise force Roboto. -->
+        <item name="android:fontFamily">@font/manrope</item>
+        <item name="fontFamily">@font/manrope</item>
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.Peak.DisplaySmall</item>
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.Peak.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Peak.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Peak.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Peak.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Peak.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Peak.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Peak.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Peak.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Peak.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Peak.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Peak.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.Peak.LabelSmall</item>
+    </style>
+
+    <style name="Theme.Peak_POE_Pt2" parent="Base.Theme.Peak_POE_Pt2" />
+</resources>

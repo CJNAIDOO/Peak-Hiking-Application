@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/bottom_nav_graph"
+    app:startDestination="@id/exploreFragment">
+
+    <fragment
+        android:id="@+id/exploreFragment"
+        android:name="com.example.peak_poe_pt2.ExploreFragment"
+        android:label="Explore"
+        tools:layout="@layout/fragment_explore" />
+
+    <fragment
+        android:id="@+id/trackFragment"
+        android:name="com.example.peak_poe_pt2.TrackFragment"
+        android:label="Track"
+        tools:layout="@layout/fragment_track" />
+
+    <fragment
+        android:id="@+id/myTrailsFragment"
+        android:name="com.example.peak_poe_pt2.MyTrailsFragment"
+        android:label="My Trails"
+        tools:layout="@layout/fragment_my_trails" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.peak_poe_pt2.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" >
+
+        <action
+            android:id="@+id/action_profileFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment" />
+
+        <action
+            android:id="@+id/action_profileFragment_to_myHikesFragment"
+            app:destination="@id/myHikesFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.peak_poe_pt2.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <!-- Part 3, Hike Recap -->
+    <fragment
+        android:id="@+id/myHikesFragment"
+        android:name="com.example.peak_poe_pt2.MyHikesFragment"
+        android:label="My hikes"
+        tools:layout="@layout/fragment_my_hikes" />
+
+    <fragment
+        android:id="@+id/hikeRecapFragment"
+        android:name="com.example.peak_poe_pt2.HikeRecapFragment"
+        android:label="Hike recap"
+        tools:layout="@layout/fragment_hike_recap">
+
+        <argument
+            android:name="tripId"
+            app:argType="long" />
+    </fragment>
+
+</navigation>

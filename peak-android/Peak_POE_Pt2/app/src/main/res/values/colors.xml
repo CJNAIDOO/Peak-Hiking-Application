@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== Brand =====
+         Orange is PEAK's action colour (primary buttons, the live stats card).
+         Light mode uses a deeper orange so white text on it, and orange text on the cream
+         background, both pass WCAG AA (4.5:1). The original #F5842B only reached 2.6:1.
+         Dark mode keeps the bright orange, which passes on dark backgrounds (7.3:1). -->
+    <color name="peak_orange">#B5500B</color>
+    <color name="peak_orange_bright">#F5842B</color>
+    <color name="peak_orange_light">#FBBE7E</color>
+    <!-- Text and icons drawn on an orange fill -->
+    <color name="peak_on_orange">#FFFFFF</color>
+
+    <!-- Violet is the accent for controls: switches, toggles, the open tab, focus. -->
+    <color name="peak_violet">#7C3AED</color>
+    <color name="peak_on_violet">#FFFFFF</color>
+    <color name="peak_violet_container">#EDE7FE</color>
+    <color name="peak_on_violet_container">#2E1065</color>
+
+    <color name="white">#FFFFFFFF</color>
+    <color name="peak_recording_red">#FF3B30</color>
+    <color name="peak_error">#C62828</color>
+
+    <!-- Semantic colors — these are what layouts should actually reference.
+         Light mode values here; values-night/colors.xml overrides them. -->
+    <color name="peak_background">#F5F1E8</color>
+    <color name="peak_surface">#FFFFFF</color>
+    <color name="peak_text_primary">#1A1A1A</color>
+    <color name="peak_text_secondary">#6B6B6B</color>
+    <color name="peak_divider">#D9D2C2</color>
+    <color name="peak_stats_overlay">#CC1A1A1A</color>
+
+    <!-- Kept for backward compatibility with existing layout references —
+         point at the same semantic colors, so nothing breaks while we
+         gradually migrate layouts (see Step 3). -->
+    <color name="peak_cream">@color/peak_background</color>
+    <color name="peak_black">@color/peak_text_primary</color>
+</resources>

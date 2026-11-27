@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bottom bar: the open tab is violet, the others are muted, so "where am I" is obvious at a glance. -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="@color/peak_violet" android:state_checked="true" />
+    <item android:color="@color/peak_text_secondary" />
+</selector>

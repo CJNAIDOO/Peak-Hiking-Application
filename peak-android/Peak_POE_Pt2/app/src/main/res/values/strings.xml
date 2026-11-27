@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ===== Common ===== -->
+    <string name="cd_logo">PEAK logo</string>
+    <string name="cd_back">Back</string>
+    <string name="action_log_in">Log in</string>
+    <string name="action_close">Close</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_not_now">Not now</string>
+    <string name="biometric_cancel">Cancel</string>
+
+    <!-- ===== Welcome ===== -->
+    <string name="welcome_create_account">Create an account</string>
+
+    <!-- ===== Login/Register ===== -->
+    <string name="label_email">EMAIL</string>
+    <string name="label_password">PASSWORD</string>
+
+    <!-- ===== Login ===== -->
+    <string name="login_or_continue_with">or continue with</string>
+    <string name="login_continue_google">Continue with Google</string>
+    <string name="error_email_password_required">Email and password required</string>
+    <string name="go_to_register">Don\'t have an account? <u>Sign up</u></string>
+
+    <!-- ===== Register ===== -->
+    <string name="label_name">NAME</string>
+    <string name="register_create_account">Create account</string>
+    <string name="register_start_journey">Start your journey with</string>
+    <string name="register_have_account">Already have an account? Log in</string>
+    <string name="error_all_fields_required">All fields are required</string>
+
+    <!-- ===== Navigation ===== -->
+    <string name="nav_explore">Explore</string>
+    <string name="nav_track">Track</string>
+    <string name="nav_my_trails">My Trails</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- ===== Explore ===== -->
+    <string name="explore_search_hint">Search routes, places...</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_moderate">Moderate</string>
+    <string name="difficulty_hard">Hard</string>
+    <string name="sort_most_popular">Most Popular</string>
+    <string name="sort_nearest">Nearest to Me</string>
+    <string name="explore_empty">No trails match your filters</string>
+    <string name="explore_location_needed">Location permission needed for \'Nearest to Me\'</string>
+    <string name="explore_location_failed">Couldn\'t get current location. Try again outdoors or with GPS enabled.</string>
+    <string name="error_load_trails">Could not load trails (%1$d)</string>
+
+    <!-- ===== Trail card ===== -->
+    <string name="cd_trail_map">Trail location map</string>
+    <string name="cd_bookmark">Bookmark</string>
+
+    <!-- ===== My Trails ===== -->
+    <string name="cd_no_bookmarks">No bookmarks</string>
+    <string name="my_trails_empty_title">No saved trails yet</string>
+    <string name="my_trails_empty_body">Bookmark trails from Explore to see them here</string>
+    <string name="error_load_my_trails">Could not load your trails (%1$d)</string>
+
+    <!-- ===== Track ===== -->
+    <string name="track_distance">DISTANCE</string>
+    <string name="track_pace">PACE</string>
+    <string name="track_elevation_gain">ELEVATION GAIN</string>
+    <string name="track_start">Start</string>
+    <string name="track_recording">RECORDING</string>
+    <string name="track_paused">PAUSED</string>
+    <string name="cd_pause">Pause</string>
+    <string name="cd_stop">Stop</string>
+    <string name="track_permissions_required">Location and notification permissions are required to track hikes.</string>
+    <string name="elevation_gain_m">%1$d m gain</string>
+    <string name="elevation_gain_ft">%1$d ft gain</string>
+
+    <!-- ===== Permission ===== -->
+    <string name="perm_background_title">Track hikes in the background</string>
+    <string name="perm_background_message">Peak needs \"Allow all the time\" location access so your hike keeps recording if you lock your phone or switch apps mid-trail.</string>
+
+    <!-- ===== Trip summary ===== -->
+    <string name="summary_title">Trip Complete!</string>
+    <string name="summary_distance">Distance</string>
+    <string name="summary_elevation">Elevation gain</string>
+    <string name="summary_duration">Duration</string>
+    <string name="summary_avg_pace">Avg pace</string>
+    <string name="sync_status_pending">Saved on your phone. It will sync when you\'re online.</string>
+    <string name="sync_status_synced">Synced to your account ✓</string>
+
+    <!-- ===== Notification ===== -->
+    <string name="notif_channel_name">Hike Tracking</string>
+    <string name="notif_channel_desc">Shows an ongoing notification while a hike is being tracked</string>
+    <string name="notif_tracking_title">Peak is tracking your hike</string>
+    <string name="notif_tracking_text">Recording your route in the background</string>
+    <string name="notif_paused_title">Peak tracking paused</string>
+    <string name="notif_paused_text">Tap to resume</string>
+
+    <!-- ===== Profile ===== -->
+    <string name="profile_title">Profile</string>
+    <string name="cd_settings">Settings</string>
+    <string name="profile_sign_out">Sign Out</string>
+    <string name="profile_default_name">Hiker</string>
+
+    <!-- ===== Profile stats ===== -->
+    <string name="stats_title">Your hiking stats</string>
+    <string name="stats_hikes">Hikes</string>
+    <string name="stats_total_distance">Total distance</string>
+    <string name="stats_avg_pace">Average pace</string>
+    <string name="stats_avg_distance">Average distance</string>
+    <string name="stats_elevation">Elevation gain</string>
+    <string name="stats_moving_time">Moving time</string>
+    <string name="stats_longest">Longest hike: %1$s</string>
+    <string name="stats_last_hike">Last hike: %1$s</string>
+    <string name="stats_none_yet">No hikes yet. Record one on the Track tab.</string>
+    <string name="stats_source_account">From your account</string>
+    <string name="stats_source_phone">From this phone (offline)</string>
+    <plurals name="stats_pending">
+        <item quantity="one">%d hike waiting to sync</item>
+        <item quantity="other">%d hikes waiting to sync</item>
+    </plurals>
+
+    <!-- ===== Settings ===== -->
+    <string name="settings_title">SETTINGS</string>
+    <string name="settings_preferences">Preferences</string>
+    <string name="settings_units">Units</string>
+    <string name="settings_metric">Metric</string>
+    <string name="settings_imperial">Imperial</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_light">Light</string>
+    <string name="settings_dark">Dark</string>
+    <string name="settings_system">System</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_language_system">Phone default</string>
+    <string name="settings_security">Security</string>
+    <string name="settings_biometric_label">Biometric unlock</string>
+    <string name="settings_biometric_desc">Ask for fingerprint or face when PEAK opens</string>
+
+    <!-- ===== Biometric ===== -->
+    <string name="biometric_prompt_title">Unlock PEAK</string>
+    <string name="biometric_prompt_subtitle">Confirm it\'s you to continue</string>
+    <string name="biometric_use_password">Use password instead</string>
+    <string name="biometric_enable_title">Turn on biometric unlock</string>
+    <string name="biometric_enable_subtitle">Scan your fingerprint or face to confirm</string>
+    <string name="lock_title">PEAK is locked</string>
+    <string name="lock_message">Use your fingerprint or face to continue.</string>
+    <string name="lock_unlock">Unlock</string>
+    <string name="lock_welcome_back">Welcome back, %1$s</string>
+    <string name="biometric_none_enrolled">No fingerprint or face is set up on this phone. Add one in your phone\'s settings first.</string>
+    <string name="biometric_unavailable">This phone doesn\'t support biometric unlock.</string>
+    <string name="biometric_enabled">Biometric unlock is on</string>
+    <string name="biometric_disabled">Biometric unlock is off</string>
+
+    <!-- ===== Errors ===== -->
+    <string name="error_no_connection">Could not reach the server. Check your connection and try again.</string>
+    <string name="error_google_cancelled">Google sign-in was cancelled or failed</string>
+    <string name="error_sign_in_failed">Sign-in failed. Please try again.</string>
+    <string name="error_google_rejected">Server rejected Google sign-in (%1$d)</string>
+    <string name="error_unexpected_credential">Unexpected credential type</string>
+    <string name="error_registration_failed">Registration failed</string>
+
+    <!-- ===== API errors ===== -->
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="error_user_exists">An account with this email already exists</string>
+    <string name="error_password_weak" formatted="false">Password must be at least 8 characters with a capital letter, a number and a special character (@$!%*?&amp;)</string>
+    <string name="error_invalid_email">Please enter a valid email address</string>
+    <string name="error_missing_fields">Please fill in all the fields</string>
+    <string name="error_session_expired">Your session has expired. Please log in again.</string>
+    <string name="error_google_token">Google sign-in could not be verified. Please try again.</string>
+    <string name="error_trail_not_found">That trail could not be found</string>
+    <string name="error_rate_limited">Too many attempts. Please wait a few minutes and try again.</string>
+    <string name="error_server">Something went wrong on our side. Please try again.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+
+    <!-- ===== Settings (do not translate) ===== -->
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_isizulu" translatable="false">isiZulu</string>
+
+    <!-- ===== Do not translate ===== -->
+    <string name="app_name" translatable="false">Peak</string>
+
+    <!-- ===== Trail card ===== -->
+    <string name="trail_distance_away">%1$s km away</string>
+
+    <!-- ===== Settings (do not translate) ===== -->
+    <string name="language_isixhosa" translatable="false">isiXhosa</string>
+
+    <!-- ===== Settings ===== -->
+    <string name="settings_language_title">Language</string>
+
+    <!-- ===== Real-time notifications ===== -->
+    <string name="notif_settings_title">Notifications</string>
+    <string name="notif_settings_master">Notifications</string>
+    <string name="notif_settings_master_desc">Alerts from PEAK while you hike and afterwards</string>
+    <string name="notif_settings_milestones">Distance milestones</string>
+    <string name="notif_settings_milestones_desc">Every kilometre or mile you complete</string>
+    <string name="notif_settings_recap">Recap reminders</string>
+    <string name="notif_settings_recap_desc">A nudge to add a photo and notes after a hike</string>
+    <string name="notif_settings_sync">Sync updates</string>
+    <string name="notif_settings_sync_desc">When hikes recorded offline reach your account</string>
+    <string name="notif_settings_blocked">Notifications are turned off for PEAK in your phone\'s settings. Tap to change this.</string>
+    <string name="channel_milestones_name">Hike milestones</string>
+    <string name="channel_milestones_desc">Each kilometre or mile you complete on a hike</string>
+    <string name="channel_recaps_name">Recap reminders</string>
+    <string name="channel_recaps_desc">Reminders to add a recap after a hike</string>
+    <string name="channel_sync_name">Sync updates</string>
+    <string name="channel_sync_desc">When hikes saved offline are uploaded</string>
+    <string name="notif_milestone_title_km">%1$d km done!</string>
+    <string name="notif_milestone_title_mi">%1$d mi done!</string>
+    <string name="notif_milestone_text">Moving time %1$s. Keep it up!</string>
+    <string name="notif_recap_title">How was your hike?</string>
+    <string name="notif_recap_text">Add a photo and notes to your %1$s hike.</string>
+    <string name="notif_sync_text">Your hikes recorded offline are now saved to your account.</string>
+    <string name="notif_push_hike_saved_title">Hike saved to the cloud</string>
+    <string name="notif_push_hike_saved_text">Your %1$s hike is safely stored in your PEAK account.</string>
+    <plurals name="notif_sync_title">
+        <item quantity="one">%d hike synced</item>
+        <item quantity="other">%d hikes synced</item>
+    </plurals>
+
+    <!-- ===== Hike recap ===== -->
+    <string name="recap_title_screen">Hike recap</string>
+    <string name="recap_add">Add recap</string>
+    <string name="recap_route_empty">No route was recorded for this hike</string>
+    <string name="recap_photo_add">Add photo</string>
+    <string name="recap_photo_change">Change photo</string>
+    <string name="cd_recap_photo">Hike photo</string>
+    <string name="recap_hint_title">Title</string>
+    <string name="recap_hint_notes">Notes</string>
+    <string name="recap_rating">How was it?</string>
+    <string name="recap_save">Save recap</string>
+    <string name="recap_share">Share</string>
+    <string name="recap_saved">Recap saved</string>
+    <string name="recap_photo_failed">Couldn\'t add that photo. Try another one.</string>
+    <string name="recap_not_found">This hike couldn\'t be found.</string>
+    <string name="recap_default_title">Hike on %1$s</string>
+    <string name="recap_share_text">%1$s: %2$s, %3$s elevation gain, %4$s moving time. Tracked with PEAK.</string>
+    <string name="recap_share_chooser">Share your hike</string>
+    <string name="my_hikes_title">My hikes</string>
+    <string name="my_hikes_empty_title">No hikes yet</string>
+    <string name="my_hikes_empty_body">Finish a hike on the Track tab and it will show up here.</string>
+    <string name="my_hikes_no_recap">Add a recap</string>
+    <string name="my_hikes_item_subtitle">%1$s · %2$s</string>
+</resources>

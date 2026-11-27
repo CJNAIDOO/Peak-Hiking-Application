@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <fragment
+        android:id="@+id/map"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Stats overlay — matches the rounded-card language used throughout
+         the rest of the app (Explore's trail cards use the same 14dp
+         corner radius, 2dp elevation pattern). -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top"
+        android:layout_margin="16dp"
+        app:cardCornerRadius="14dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="@color/peak_orange">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/track_distance"
+                    android:textColor="@color/peak_cream"
+                    android:textSize="11sp"
+                    android:letterSpacing="0.05" />
+                <TextView
+                    android:id="@+id/stat_distance"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="0.0 km"
+                    android:textColor="@color/peak_cream"
+                    android:textStyle="bold"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/track_pace"
+                    android:textColor="@color/peak_cream"
+                    android:textSize="11sp"
+                    android:letterSpacing="0.05" />
+                <TextView
+                    android:id="@+id/stat_pace"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="--'--&quot;/km"
+                    android:textColor="@color/peak_cream"
+                    android:textStyle="bold"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:gravity="center">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/track_elevation_gain"
+                    android:textColor="@color/peak_cream"
+                    android:textSize="11sp"
+                    android:letterSpacing="0.05" />
+                <TextView
+                    android:id="@+id/stat_elevation"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="0m"
+                    android:textColor="@color/peak_cream"
+                    android:textStyle="bold"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Permission banner — rounded to match the app's card language,
+         instead of a sharp-edged full-width strip. -->
+    <TextView
+        android:id="@+id/permission_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="100dp"
+        android:layout_marginHorizontal="16dp"
+        android:background="@drawable/bg_permission_banner"
+        android:padding="12dp"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:elevation="9dp"
+        android:visibility="gone" />
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_margin="16dp"
+        android:elevation="9dp">
+
+        <!-- Matches every other primary action button in the app —
+             52dp height, 26dp corner radius, peak_orange fill. -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/button_start"
+            android:layout_width="wrap_content"
+            android:layout_height="52dp"
+            android:layout_gravity="center"
+            android:minWidth="160dp"
+            android:text="@string/track_start"
+            android:textColor="@color/peak_cream"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            app:backgroundTint="@color/peak_orange"
+            app:cornerRadius="26dp" />
+
+        <LinearLayout
+            android:id="@+id/recording_pill"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingVertical="10dp"
+            android:background="@drawable/bg_recording_pill"
+            android:visibility="gone">
+
+            <View
+                android:layout_width="10dp"
+                android:layout_height="10dp"
+                android:background="@drawable/dot_red" />
+
+            <TextView
+                android:id="@+id/recording_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:text="@string/track_recording"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:textSize="13sp"
+                android:letterSpacing="0.05" />
+
+            <ImageButton
+                android:id="@+id/button_pause_resume"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="12dp"
+                android:padding="12dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_track_pause"
+                app:tint="@color/white"
+                android:contentDescription="@string/cd_pause" />
+
+            <ImageButton
+                android:id="@+id/button_stop"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:padding="12dp"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_track_stop"
+                app:tint="@color/white"
+                android:contentDescription="@string/cd_stop" />
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</FrameLayout>

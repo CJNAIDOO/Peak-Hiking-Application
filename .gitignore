@@ -1,0 +1,19 @@
+.idea/
+# Release signing: never commit keystores or their passwords
+*.jks
+*.keystore
+keystore.properties
+
+# Firebase config is project-specific: copy app/google-services.json.example and
+# replace it with the file from your own Firebase console.
+google-services.json
+
+# Local secrets and build output
+.env
+local.properties
+node_modules/
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab

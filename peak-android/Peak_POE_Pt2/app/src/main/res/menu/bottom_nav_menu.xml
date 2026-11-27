@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/exploreFragment"
+        android:icon="@drawable/ic_nav_explore"
+        android:title="@string/nav_explore" />
+    <item
+        android:id="@+id/trackFragment"
+        android:icon="@drawable/ic_nav_track"
+        android:title="@string/nav_track" />
+    <item
+        android:id="@+id/myTrailsFragment"
+        android:icon="@drawable/ic_nav_my_trails"
+        android:title="@string/nav_my_trails" />
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_nav_profile"
+        android:title="@string/nav_profile" />
+</menu>

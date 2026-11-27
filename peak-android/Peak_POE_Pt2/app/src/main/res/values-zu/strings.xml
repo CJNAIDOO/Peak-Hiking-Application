@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- isiZulu translations. Keys must match values/strings.xml (checked by StringsCompletenessTest). -->
+
+    <!-- ===== Common ===== -->
+    <string name="cd_logo">Ilogo ye-PEAK</string>
+    <string name="cd_back">Emuva</string>
+    <string name="action_log_in">Ngena</string>
+    <string name="action_close">Vala</string>
+    <string name="action_continue">Qhubeka</string>
+    <string name="action_not_now">Hhayi manje</string>
+    <string name="biometric_cancel">Khansela</string>
+
+    <!-- ===== Welcome ===== -->
+    <string name="welcome_create_account">Dala i-akhawunti</string>
+
+    <!-- ===== Login/Register ===== -->
+    <string name="label_email">I-IMEYILI</string>
+    <string name="label_password">IPHASIWEDI</string>
+
+    <!-- ===== Login ===== -->
+    <string name="login_or_continue_with">noma uqhubeke nge</string>
+    <string name="login_continue_google">Qhubeka nge-Google</string>
+    <string name="error_email_password_required">I-imeyili nephasiwedi kuyadingeka</string>
+    <string name="go_to_register">Awunayo i-akhawunti? <u>Bhalisa</u></string>
+
+    <!-- ===== Register ===== -->
+    <string name="label_name">IGAMA</string>
+    <string name="register_create_account">Dala i-akhawunti</string>
+    <string name="register_start_journey">Qala uhambo lwakho ne-</string>
+    <string name="register_have_account">Usunayo i-akhawunti? Ngena</string>
+    <string name="error_all_fields_required">Zonke izinkambu ziyadingeka</string>
+
+    <!-- ===== Navigation ===== -->
+    <string name="nav_explore">Hlola</string>
+    <string name="nav_track">Landelela</string>
+    <string name="nav_my_trails">Imizila Yami</string>
+    <string name="nav_profile">Iphrofayela</string>
+
+    <!-- ===== Explore ===== -->
+    <string name="explore_search_hint">Sesha imizila, izindawo...</string>
+    <string name="difficulty_easy">Kulula</string>
+    <string name="difficulty_moderate">Maphakathi</string>
+    <string name="difficulty_hard">Kunzima</string>
+    <string name="sort_most_popular">Okuthandwa kakhulu</string>
+    <string name="sort_nearest">Eziseduze kwami</string>
+    <string name="explore_empty">Ayikho imizila ehambisana nezihlungi zakho</string>
+    <string name="explore_location_needed">Imvume yendawo iyadingeka ku-\'Eziseduze kwami\'</string>
+    <string name="explore_location_failed">Akukwazekanga ukuthola indawo okuyo manje. Zama futhi ungaphandle noma ne-GPS ivuliwe.</string>
+    <string name="error_load_trails">Akukwazekanga ukulayisha imizila (%1$d)</string>
+
+    <!-- ===== Trail card ===== -->
+    <string name="cd_trail_map">Imephu yendawo yomzila</string>
+    <string name="cd_bookmark">Londoloza</string>
+
+    <!-- ===== My Trails ===== -->
+    <string name="cd_no_bookmarks">Akukho okulondoloziwe</string>
+    <string name="my_trails_empty_title">Ayikho imizila elondoloziwe okwamanje</string>
+    <string name="my_trails_empty_body">Londoloza imizila ku-Hlola ukuze uyibone lapha</string>
+    <string name="error_load_my_trails">Akukwazekanga ukulayisha imizila yakho (%1$d)</string>
+
+    <!-- ===== Track ===== -->
+    <string name="track_distance">IBANGA</string>
+    <string name="track_pace">IJUBANE</string>
+    <string name="track_elevation_gain">UKUKHUPHUKA</string>
+    <string name="track_start">Qala</string>
+    <string name="track_recording">KUYAQOPHA</string>
+    <string name="track_paused">KUMISIWE</string>
+    <string name="cd_pause">Misa okwesikhashana</string>
+    <string name="cd_stop">Yima</string>
+    <string name="track_permissions_required">Izimvume zendawo nezaziso ziyadingeka ukuze kulandelelwe uhambo.</string>
+    <string name="elevation_gain_m">%1$d m ukukhuphuka</string>
+    <string name="elevation_gain_ft">%1$d ft ukukhuphuka</string>
+
+    <!-- ===== Permission ===== -->
+    <string name="perm_background_title">Landelela uhambo ngemuva</string>
+    <string name="perm_background_message">I-Peak idinga imvume yendawo ethi \"Vumela ngaso sonke isikhathi\" ukuze uhambo lwakho luqhubeke luqoshwa noma ukhiya ifoni yakho noma ushintsha izinhlelo usendleleni.</string>
+
+    <!-- ===== Trip summary ===== -->
+    <string name="summary_title">Uhambo Luphelile!</string>
+    <string name="summary_distance">Ibanga</string>
+    <string name="summary_elevation">Ukukhuphuka</string>
+    <string name="summary_duration">Isikhathi</string>
+    <string name="summary_avg_pace">Ijubane elimaphakathi</string>
+    <string name="sync_status_pending">Kugcinwe efonini yakho. Kuzovumelaniswa uma usu-inthanethi.</string>
+    <string name="sync_status_synced">Kuvumelaniswe ne-akhawunti yakho ✓</string>
+
+    <!-- ===== Notification ===== -->
+    <string name="notif_channel_name">Ukulandelela Uhambo</string>
+    <string name="notif_channel_desc">Kubonisa isaziso esiqhubekayo ngenkathi uhambo lulandelelwa</string>
+    <string name="notif_tracking_title">I-Peak ilandelela uhambo lwakho</string>
+    <string name="notif_tracking_text">Iqopha umzila wakho ngemuva</string>
+    <string name="notif_paused_title">Ukulandelela kwe-Peak kumisiwe</string>
+    <string name="notif_paused_text">Thepha ukuze uqhubeke</string>
+
+    <!-- ===== Profile ===== -->
+    <string name="profile_title">Iphrofayela</string>
+    <string name="cd_settings">Izilungiselelo</string>
+    <string name="profile_sign_out">Phuma</string>
+    <string name="profile_default_name">Umhambi</string>
+
+    <!-- ===== Profile stats ===== -->
+    <string name="stats_title">Izibalo zakho zokuhamba</string>
+    <string name="stats_hikes">Izinhambo</string>
+    <string name="stats_total_distance">Ibanga eliphelele</string>
+    <string name="stats_avg_pace">Ijubane elimaphakathi</string>
+    <string name="stats_avg_distance">Ibanga elimaphakathi</string>
+    <string name="stats_elevation">Ukukhuphuka</string>
+    <string name="stats_moving_time">Isikhathi sokuhamba</string>
+    <string name="stats_longest">Uhambo olude kakhulu: %1$s</string>
+    <string name="stats_last_hike">Uhambo lokugcina: %1$s</string>
+    <string name="stats_none_yet">Akukabi khona uhambo. Qopha olulodwa kuthebhu ethi Landelela.</string>
+    <string name="stats_source_account">Kusuka ku-akhawunti yakho</string>
+    <string name="stats_source_phone">Kusuka kule foni (ungaxhunyiwe)</string>
+    <plurals name="stats_pending">
+        <item quantity="one">Uhambo olu-%d lulinde ukuvumelaniswa</item>
+        <item quantity="other">Izinhambo ezi-%d zilinde ukuvumelaniswa</item>
+    </plurals>
+
+    <!-- ===== Settings ===== -->
+    <string name="settings_title">IZILUNGISELELO</string>
+    <string name="settings_preferences">Okuncamelayo</string>
+    <string name="settings_units">Amayunithi</string>
+    <string name="settings_metric">Imethrikhi</string>
+    <string name="settings_imperial">Impiriyali</string>
+    <string name="settings_theme">Itimu</string>
+    <string name="settings_light">Ukukhanya</string>
+    <string name="settings_dark">Kumnyama</string>
+    <string name="settings_system">Isistimu</string>
+    <string name="settings_language">Ulimi</string>
+    <string name="settings_language_system">Okuzenzakalelayo kwefoni</string>
+    <string name="settings_security">Ukuphepha</string>
+    <string name="settings_biometric_label">Ukuvula nge-biometric</string>
+    <string name="settings_biometric_desc">Cela izigxivizo zeminwe noma ubuso uma i-PEAK ivuleka</string>
+
+    <!-- ===== Biometric ===== -->
+    <string name="biometric_prompt_title">Vula i-PEAK</string>
+    <string name="biometric_prompt_subtitle">Qinisekisa ukuthi nguwe ukuze uqhubeke</string>
+    <string name="biometric_use_password">Sebenzisa iphasiwedi esikhundleni</string>
+    <string name="biometric_enable_title">Vula ukuvula nge-biometric</string>
+    <string name="biometric_enable_subtitle">Skena izigxivizo zeminwe noma ubuso ukuze uqinisekise</string>
+    <string name="lock_title">I-PEAK ikhiyiwe</string>
+    <string name="lock_message">Sebenzisa izigxivizo zeminwe noma ubuso ukuze uqhubeke.</string>
+    <string name="lock_unlock">Vula</string>
+    <string name="lock_welcome_back">Siyakwamukela futhi, %1$s</string>
+    <string name="biometric_none_enrolled">Azikho izigxivizo zeminwe noma ubuso obusethiwe kule foni. Engeza kuqala kuzilungiselelo zefoni yakho.</string>
+    <string name="biometric_unavailable">Le foni ayikusekeli ukuvula nge-biometric.</string>
+    <string name="biometric_enabled">Ukuvula nge-biometric kuvuliwe</string>
+    <string name="biometric_disabled">Ukuvula nge-biometric kuvaliwe</string>
+
+    <!-- ===== Errors ===== -->
+    <string name="error_no_connection">Akukwazekanga ukuxhumana neseva. Hlola uxhumano lwakho bese uzama futhi.</string>
+    <string name="error_google_cancelled">Ukungena nge-Google kukhanseliwe noma kuhlulekile</string>
+    <string name="error_sign_in_failed">Ukungena kuhlulekile. Sicela uzame futhi.</string>
+    <string name="error_google_rejected">Iseva yenqabile ukungena nge-Google (%1$d)</string>
+    <string name="error_unexpected_credential">Uhlobo lobufakazi obungalindelekile</string>
+    <string name="error_registration_failed">Ukubhalisa kuhlulekile</string>
+
+    <!-- ===== API errors ===== -->
+    <string name="error_invalid_credentials">I-imeyili noma iphasiwedi ayilungile</string>
+    <string name="error_user_exists">I-akhawunti enale imeyili isivele ikhona</string>
+    <string name="error_password_weak" formatted="false">Iphasiwedi kumele ibe nezinhlamvu okungenani ezi-8, inhlamvu enkulu, inombolo nophawu olukhethekile (@$!%*?&amp;)</string>
+    <string name="error_invalid_email">Sicela ufake ikheli le-imeyili elivumelekile</string>
+    <string name="error_missing_fields">Sicela ugcwalise zonke izinkambu</string>
+    <string name="error_session_expired">Iseshini yakho iphelelwe yisikhathi. Sicela ungene futhi.</string>
+    <string name="error_google_token">Ukungena nge-Google akukwazanga ukuqinisekiswa. Sicela uzame futhi.</string>
+    <string name="error_trail_not_found">Lowo mzila awutholakalanga</string>
+    <string name="error_rate_limited">Imizamo iningi kakhulu. Sicela ulinde imizuzu embalwa bese uzama futhi.</string>
+    <string name="error_server">Kukhona okungahambanga kahle ngasohlangothini lwethu. Sicela uzame futhi.</string>
+    <string name="error_generic">Kukhona okungahambanga kahle. Sicela uzame futhi.</string>
+
+    <!-- ===== Trail card ===== -->
+    <string name="trail_distance_away">%1$s km ukusuka kuwe</string>
+
+    <!-- ===== Settings ===== -->
+    <string name="settings_language_title">Ulimi</string>
+
+    <!-- ===== Real-time notifications ===== -->
+    <string name="notif_settings_title">Izaziso</string>
+    <string name="notif_settings_master">Izaziso</string>
+    <string name="notif_settings_master_desc">Izexwayiso ezivela ku-PEAK ngesikhathi uhamba nangemuva</string>
+    <string name="notif_settings_milestones">Amabanga ofinyelele kuwo</string>
+    <string name="notif_settings_milestones_desc">Yonke ikhilomitha noma imayela oliqedayo</string>
+    <string name="notif_settings_recap">Izikhumbuzo zokubuyekeza</string>
+    <string name="notif_settings_recap_desc">Isikhumbuzo sokwengeza isithombe namanothi ngemuva kohambo</string>
+    <string name="notif_settings_sync">Izibuyekezo zokuvumelanisa</string>
+    <string name="notif_settings_sync_desc">Lapho uhambo olurekhodwe ungaxhunyiwe lufika ku-akhawunti yakho</string>
+    <string name="notif_settings_blocked">Izaziso zivaliwe ku-PEAK kumasethingi efoni yakho. Thepha ukuze ushintshe lokhu.</string>
+    <string name="channel_milestones_name">Amabanga ohambo</string>
+    <string name="channel_milestones_desc">Yonke ikhilomitha noma imayela oliqedayo ohambweni</string>
+    <string name="channel_recaps_name">Izikhumbuzo zokubuyekeza</string>
+    <string name="channel_recaps_desc">Izikhumbuzo zokwengeza ukubuyekeza ngemuva kohambo</string>
+    <string name="channel_sync_name">Izibuyekezo zokuvumelanisa</string>
+    <string name="channel_sync_desc">Lapho uhambo olugcinwe ungaxhunyiwe lulayishwa</string>
+    <string name="notif_milestone_title_km">%1$d km uqedile!</string>
+    <string name="notif_milestone_title_mi">%1$d mi uqedile!</string>
+    <string name="notif_milestone_text">Isikhathi sokuhamba %1$s. Qhubeka kanjalo!</string>
+    <string name="notif_recap_title">Bekunjani ukuhamba kwakho?</string>
+    <string name="notif_recap_text">Engeza isithombe namanothi ohambweni lwakho lwe-%1$s.</string>
+    <string name="notif_sync_text">Uhambo lwakho olurekhodwe ungaxhunyiwe manje selugcinwe ku-akhawunti yakho.</string>
+    <string name="notif_push_hike_saved_title">Uhambo lugcinwe efwini</string>
+    <string name="notif_push_hike_saved_text">Uhambo lwakho lwe-%1$s selugcinwe ngokuphephile ku-akhawunti yakho ye-PEAK.</string>
+    <plurals name="notif_sync_title">
+        <item quantity="one">Uhambo olu-%d luvumelanisiwe</item>
+        <item quantity="other">Uhambo olu-%d luvumelanisiwe</item>
+    </plurals>
+
+    <!-- ===== Hike recap ===== -->
+    <string name="recap_title_screen">Ukubuyekezwa kohambo</string>
+    <string name="recap_add">Engeza ukubuyekeza</string>
+    <string name="recap_route_empty">Ayikho indlela erekhodiwe yalolu hambo</string>
+    <string name="recap_photo_add">Engeza isithombe</string>
+    <string name="recap_photo_change">Shintsha isithombe</string>
+    <string name="cd_recap_photo">Isithombe sohambo</string>
+    <string name="recap_hint_title">Isihloko</string>
+    <string name="recap_hint_notes">Amanothi</string>
+    <string name="recap_rating">Bekunjani?</string>
+    <string name="recap_save">Gcina ukubuyekeza</string>
+    <string name="recap_share">Yabelana</string>
+    <string name="recap_saved">Ukubuyekeza kugciniwe</string>
+    <string name="recap_photo_failed">Asikwazanga ukwengeza leso sithombe. Zama esinye.</string>
+    <string name="recap_not_found">Lolu hambo alutholakalanga.</string>
+    <string name="recap_default_title">Uhambo lwango-%1$s</string>
+    <string name="recap_share_text">%1$s: %2$s, %3$s ukukhuphuka, %4$s isikhathi sokuhamba. Kurekhodwe nge-PEAK.</string>
+    <string name="recap_share_chooser">Yabelana ngohambo lwakho</string>
+    <string name="my_hikes_title">Uhambo lwami</string>
+    <string name="my_hikes_empty_title">Akukabi khona uhambo</string>
+    <string name="my_hikes_empty_body">Qeda uhambo kuthebhu ethi Landelela, luzovela lapha.</string>
+    <string name="my_hikes_no_recap">Engeza ukubuyekeza</string>
+    <string name="my_hikes_item_subtitle">%1$s · %2$s</string>
+</resources>
